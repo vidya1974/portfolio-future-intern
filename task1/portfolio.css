@@ -1,0 +1,235 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #ff1493, #ffffff); /* dark pink and white */
+  font-family: Arial, sans-serif;
+  color: #000;
+  min-height: 100vh;
+}
+
+
+/* Header */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: #333;
+  padding: 10px 0;
+  z-index: 999;
+}
+
+header ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header li {
+  margin: 0 20px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Main */
+main {
+  margin-top: 60px;
+}
+
+#about,
+#skills,
+#contact {
+  background: linear-gradient(to bottom right, #ff1493, #ffffff); /* Dark pink to white */
+  padding: 50px 20px;
+  border-radius: 15px;
+  margin: 30px auto;
+  max-width: 1200px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Section Styling */
+section {
+  min-height: 100vh;
+  padding: 50px 20px;
+  margin: 20px auto;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.85); /* transparent soft white */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width:1000px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Home Section */
+#home {
+  background-color: rgba(255, 240, 245, 0.5);
+}
+
+.home-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+  justify-content: center;
+}
+
+.home-text h1 {
+  font-size: 2.5em;
+  color: #0d1b66;
+}
+
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  background: url('profile.jpg') center/cover no-repeat;
+  border-radius: 50%;
+  border: 5px solid #333;
+}
+
+/* About Section */
+#about p {
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #0d1b66;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+/* Connect Button */
+.connect-btn {
+  background-color: #ff66b2;
+  color: white;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+.connect-btn:hover {
+  background-color: #ff3385;
+}
+
+/* Skills Section */
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.skills-list li {
+  font-size: 1.5em;
+  font-weight: bold;
+  padding: 15px 30px;
+  background-color: #d291ff; /* Bright purple */
+  color: #0d1b66; /* Dark blue text */
+  border-radius: 10px;
+  width: 250px;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.skills-list li:nth-child(1) { animation-delay: 0.2s; }
+skills-list li:nth-child(2) { animation-delay: 0.4s; }
+.skills-list li:nth-child(3) { animation-delay: 0.6s; }
+.skills-list li:nth-child(4) { animation-delay: 0.8s; }
+.skills-list li:nth-child(5) { animation-delay: 1s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#contact {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    #contact h2 {
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+      max-width: 500px;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 10px;
+      font-size: 1em;
+      border: 2px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .contact-form button {
+      padding: 12px;
+      background-color: #333;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #555;
+    }
+
+    .social-links {
+      list-style: none;
+      padding: 20px 0 0;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .social-links a {
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
